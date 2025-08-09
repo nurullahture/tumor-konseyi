@@ -1,0 +1,43 @@
+{
+  "mrn": "A12345",
+  "patient_name": "Test Hasta",
+  "dob": "1972-05-04",
+  "sex": "Erkek",
+  "center": "X Hastanesi",
+  "referring_physician": "KBB",
+  "chief_complaint": "Ses kısıklığı ve disfaji",
+  "history_present_illness": "3 aydır progresif.",
+  "pmh": "HT",
+  "meds": "ACE inhibitörü",
+  "allergies": "Penisilin",
+  "performance": "ECOG 1",
+  "primary_site": "Larinks",
+  "histology": "Skuamöz Hücreli Karsinom",
+  "diagnosis_date": "2025-06-20",
+  "imaging_modalities": [
+    "BT",
+    "MRG"
+  ],
+  "imaging_summary": "Glottik düzeyde kitle.",
+  "tnm_system": "AJCC 8",
+  "ct": "T3",
+  "cn": "N1",
+  "cm": "M0",
+  "discussion_points": "Organ koruma vs cerrahi",
+  "treatment_options": [
+    "Kemo-Radyoterapi",
+    "Cerrahi"
+  ],
+  "final_recommendation": "Kemo-Radyoterapi",
+  "responsible_services": "Radyasyon Onk., Medikal Onk.",
+  "follow_up": "RT bitiminden 6 hafta sonra kontrol",
+  "board_date": "2025-08-10",
+  "board_mode": "Hibrit",
+  "attendees": "KBB, RO, MO, Patoloji, Radyoloji",
+  "presenter": "Dr. A",
+  "patient_consent": "Alındı",
+  "data_sharing": "Kısıtlı",
+  "attachments": "PET-BT raporu",
+  "case_priority": "Öncelikli",
+  "qa_flags": "—"
+}
